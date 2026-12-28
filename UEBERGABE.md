@@ -1,5 +1,11 @@
 # Übergabe: NUMEN1156-Profil und Projekte
 
+## Jetzt dran
+
+**Priorität:** Alle drei Projekte – KETTE12, ARCHÉGOLD Command Center und abstract-background.
+
+**Nächste Aufgabe:** Für jedes Projekt README, letzten Commit und vorhandene Tests/CI prüfen und einen belegten Status in dieser Übergabe festhalten. Bis dahin sind die Laufzeit- und Funktionsstände nicht verifiziert.
+
 ## Ziel
 
 Das Profil-Repository `NUMEN1156/NUMEN1156` bündelt aktive Projekte, Prototypen und wiederverwendbare Konfigurationen rund um KI-gestützte Recherche, Schreiben, Analyse, Automatisierung und Modell-Routing. Das README bezeichnet den aktuellen Stand als „ARCHÉGOLD NEXUS NUMEN ORIGIN 0.1“.
@@ -10,10 +16,10 @@ Das Profil-Repository `NUMEN1156/NUMEN1156` bündelt aktive Projekte, Prototypen
 | --- | --- | --- |
 | Profil und Projektübersicht | [NUMEN1156/NUMEN1156](https://github.com/NUMEN1156/NUMEN1156) | Einstiegspunkt und Sammlung aktiver Projekte und Experimente. |
 | ARCHÉGOLD Command Center | [Live-Demo](https://kiworkdash-mmeulqdy.manus.space) | Dunkler, mobilfähiger KI-Arbeitsbereich für Chats, System-Prompts, Schnellaktionen, OpenRouter-Modellzugriff, Cloud-Sync und Wiederherstellung von Workspace-Snapshots. |
-| omega-nexus-kette12 | Repository laut bisheriger Recherche; Link noch zu ergänzen | Relay-Backbone der omega-nexus-Architektur; laut vorliegender Beschreibung mit Relay-Kern in Tokio und Foundry-Projekt für L1-Contracts. |
-| abstract-background | Repository laut bisheriger Recherche; Link noch zu ergänzen | Fragt mehrere KI-Modelle parallel ab und führt Antworten nachvollziehbar gewichtet zusammen. |
+| [omega-nexus-kette12](https://github.com/NUMEN1156/omega-nexus-kette12) | NUMEN1156/omega-nexus-kette12 | Relay-Backbone der omega-nexus-Architektur; laut bisheriger Beschreibung mit Relay-Kern in Tokio und Foundry-Projekt für L1-Contracts. |
+| [abstract-background](https://github.com/NUMEN1156/abstract-background) | NUMEN1156/abstract-background | Fragt mehrere KI-Modelle parallel ab und führt Antworten nachvollziehbar gewichtet zusammen. Die im README dokumentierte Konsens-Messung beruht auf simulierten Anbieter-Antworten. |
 
-Die öffentlichen Projekte oben bilden nicht notwendigerweise den vollständigen Projektbestand ab. Details und Links zu `omega-nexus-kette12` und `abstract-background` sollten anhand der jeweiligen Repositories bestätigt werden.
+Die öffentlichen Projekte oben bilden nicht notwendigerweise den vollständigen Projektbestand ab. Die Beschreibungen ersetzen keine Prüfung des aktuellen Laufzeit- oder Entwicklungsstands.
 
 ## Stand
 
@@ -21,7 +27,9 @@ Die öffentlichen Projekte oben bilden nicht notwendigerweise den vollständigen
 
 **Nicht verifiziert:** Ob alle genannten Funktionen aktuell erreichbar und getestet sind, ob Cloud-Sync zuverlässig funktioniert und ob die Projekte `omega-nexus-kette12` und `abstract-background` laufen oder aktiv gepflegt werden.
 
-**Geplant/vorgeschlagen:** Eine Aufnahme in das OpenRouter-App-Verzeichnis wird im README über einen vorgeschlagenen [Pull Request](https://github.com/NUMEN1156/awesome-openrouter/pull/1) erwähnt; der tatsächliche Status ist hier nicht geprüft.
+**abstract-background-Messdaten:** Das README weist aus, dass die Konsens-Messung mit vier Modellen und 41 Aussagen auf simulierten Anbieter-Antworten beruht. Sie ist daher kein Nachweis für Konsens-Verhalten mit echten Anbieter-Antworten.
+
+**OpenRouter-Verzeichnis:** [PR #1](https://github.com/NUMEN1156/awesome-openrouter/pull/1) zielt auf `NUMEN1156/awesome-openrouter` (den eigenen Fork), nicht auf `OpenRouterTeam/awesome-openrouter`. Er reicht die App daher nicht im offiziellen Verzeichnis ein. GitHub zeigt den PR als geschlossen. Für eine offizielle Aufnahme wäre ein PR gegen `OpenRouterTeam/awesome-openrouter` nötig.
 
 ## Entscheidungen und Begründungen
 
@@ -31,10 +39,9 @@ Die öffentlichen Projekte oben bilden nicht notwendigerweise den vollständigen
 
 Weitere Architekturentscheidungen, verworfene Ansätze und deren Begründungen sind aus dem README nicht ersichtlich und müssen gegebenenfalls aus den Gemini-Chats oder Projekt-Repositories ergänzt werden.
 
-## Nächste Schritte
+## Weitere offene Punkte (nicht priorisiert)
 
-1. Repositories und Links für `omega-nexus-kette12` und `abstract-background` ergänzen und ihre aktuellen README-/Projektstände prüfen.
-2. Die Live-Demo anhand der im README beschriebenen Abläufe testen: Anmeldung, Chat/Schnellaktion, Profilwechsel sowie Archivieren und Wiederherstellen.
-3. Den Status des OpenRouter-App-Verzeichnis-Pull-Requests prüfen.
-4. Aus dem Gemini-Export wichtige Entscheidungen, verworfene Wege und offene Ideen herausziehen und diese Übergabe ergänzen.
-5. Für jeden Baustein Verantwortlichkeit, letzten bestätigten Stand und konkrete nächste Aufgabe festhalten.
+1. Die aktuelle Funktion der Command-Center-Live-Demo testen: Anmeldung, Chat/Schnellaktion, Profilwechsel sowie Archivieren und Wiederherstellen.
+2. Die aktuellen README-/Projektstände von `omega-nexus-kette12` und `abstract-background` prüfen.
+3. Falls das offizielle OpenRouter-Verzeichnis weiterhin gewünscht ist, einen PR gegen `OpenRouterTeam/awesome-openrouter` vorbereiten.
+4. Aus dem Gemini-Export wichtige Entscheidungen, verworfene Wege und offene Ideen ergänzen.
