@@ -2,9 +2,11 @@
 
 ## Jetzt dran
 
-**Priorität:** Alle drei Projekte – KETTE12, ARCHÉGOLD Command Center und abstract-background.
+**Priorität:** KETTE12. Danach folgen Command Center und abstract-background.
 
-**Nächste Aufgabe:** Für jedes Projekt README, letzten Commit und vorhandene Tests/CI prüfen und einen belegten Status in dieser Übergabe festhalten. Bis dahin sind die Laufzeit- und Funktionsstände nicht verifiziert.
+**Aufgabe (abgeschlossen):** Tests und CI auf `main` für Commit [`fec1e5025cc72009b5fa3438e2cd1576d2873eb0`](https://github.com/NUMEN1156/omega-nexus-kette12/commit/fec1e5025cc72009b5fa3438e2cd1576d2873eb0) prüfen. Dieser Commit ist der aktuelle `main`-Stand und wurde am 2026-11-30 erstellt.
+
+**Ergebnis vom 2026-12-28:** Lokal bestanden `cargo fmt --all -- --check`, `cargo check`, `cargo test` (13 Tests) und `python3 -m unittest discover -s Core/tests -p 'test_*.py'` (8 Tests). `cargo check` meldet Compiler-Warnungen, aber keinen Fehler. GitHub Actions [Rust CI #46357529034](https://github.com/NUMEN1156/omega-nexus-kette12/actions/runs/46357529034) wurde auf demselben Commit erneut ausgeführt; alle drei Jobs (`check`, `mock-accelerator`, `anvil-e2e`) waren erfolgreich, einschließlich `forge test` und Anvil-E2E. Forge/Anvil waren lokal nicht installiert und wurden daher nur in CI ausgeführt.
 
 ## Ziel
 
@@ -25,7 +27,7 @@ Die öffentlichen Projekte oben bilden nicht notwendigerweise den vollständigen
 
 **Im README beschrieben:** Das ARCHÉGOLD Command Center wird als Live-Demo verlinkt. Als Funktionen werden Chat, Schnellaktionen, System-Prompt-Profile (Research Analyst, Code Forge, Security Sentinel), Archivierung und Wiederherstellung von Snapshots sowie OpenRouter-Routing genannt.
 
-**Nicht verifiziert:** Ob alle genannten Funktionen aktuell erreichbar und getestet sind, ob Cloud-Sync zuverlässig funktioniert und ob die Projekte `omega-nexus-kette12` und `abstract-background` laufen oder aktiv gepflegt werden.
+**Nicht verifiziert:** Ob die Command-Center-Demo erreichbar ist und Cloud-Sync zuverlässig funktioniert, ob KETTE12 in einer Zielumgebung läuft oder ob abstract-background aktuell betrieben wird. KETTE12s Tests und CI sind im Abschnitt „Jetzt dran“ belegt.
 
 **abstract-background-Messdaten:** Das README weist aus, dass die Konsens-Messung mit vier Modellen und 41 Aussagen auf simulierten Anbieter-Antworten beruht. Sie ist daher kein Nachweis für Konsens-Verhalten mit echten Anbieter-Antworten.
 
@@ -39,9 +41,9 @@ Die öffentlichen Projekte oben bilden nicht notwendigerweise den vollständigen
 
 Weitere Architekturentscheidungen, verworfene Ansätze und deren Begründungen sind aus dem README nicht ersichtlich und müssen gegebenenfalls aus den Gemini-Chats oder Projekt-Repositories ergänzt werden.
 
-## Weitere offene Punkte (nicht priorisiert)
+## Danach
 
-1. Die aktuelle Funktion der Command-Center-Live-Demo testen: Anmeldung, Chat/Schnellaktion, Profilwechsel sowie Archivieren und Wiederherstellen.
-2. Die aktuellen README-/Projektstände von `omega-nexus-kette12` und `abstract-background` prüfen.
+1. **Command Center:** Live-Demo testen: Anmeldung, Chat/Schnellaktion, Profilwechsel sowie Archivieren und Wiederherstellen.
+2. **abstract-background:** README-/Projektstand prüfen; Konsens-Messdaten basieren auf simulierten Anbieter-Antworten.
 3. Falls das offizielle OpenRouter-Verzeichnis weiterhin gewünscht ist, einen PR gegen `OpenRouterTeam/awesome-openrouter` vorbereiten.
 4. Aus dem Gemini-Export wichtige Entscheidungen, verworfene Wege und offene Ideen ergänzen.
